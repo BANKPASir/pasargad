@@ -1,0 +1,264 @@
+/* =========================================================
+   brand.css
+   استایل اختصاصیِ برند که در فایل‌های اصلی موجود نبود
+   (در سایت اصلی داخل /bank/InternetBank/css/main.css قرار داشت)
+   این فایل باید آخرین استایل لود شود.
+   ========================================================= */
+
+/* ---------- پس‌زمینه صفحه ---------- */
+body {
+    background-color: #23282c;
+    background-image: url("../img/Blacklogintexture.jpg");
+    background-repeat: repeat;
+    background-size: 420px auto;
+    background-position: center top;
+}
+
+/* ---------- فونت ---------- */
+/* فایل‌های فونت IRANSans همراه پروژه نبودند و آدرس‌شان خطای ۴۰۴ می‌داد.
+   به همین دلیل فونت آزاد «وزیرمتن» (Vazirmatn - OFL) در پوشه fonts
+   قرار گرفت و با همان نام خانواده‌ی IRANSans-web معرفی شد.
+   اگر فونت اصلی IRANSans را دارید، فایل‌ها را با همین نام‌ها در
+   پوشه fonts جایگزین کنید. */
+@font-face {
+    font-family: "IRANSans-web";
+    src: url("../fonts/Vazirmatn-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IRANSans-web";
+    src: url("../fonts/Vazirmatn-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IRANSans-web";
+    src: url("../fonts/Vazirmatn-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IRANSans-web";
+    src: url("../fonts/Vazirmatn-Black.woff2") format("woff2");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IRANSansMedium";
+    src: url("../fonts/Vazirmatn-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IRANSans";
+    src: url("../fonts/Vazirmatn-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body,
+.IRANSans,
+.IRANSansBold,
+.IRANSansLight,
+.login,
+.login .form-content .form .form-group input,
+.login .form-content .form .form-group select,
+.login footer,
+.btn {
+    font-family: "IRANSans-web", "IRANSans", Vazirmatn, Tahoma, "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- لوگو ---------- */
+.login .form-content .logo-company {
+    width: 96px;
+    height: 130px;
+    background-image: url("../img/logo-mine.svg");
+    background-size: 100% 100%;
+}
+
+/* ---------- نام برند ---------- */
+.brand-name {
+    margin: 18px 0 0;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: .2px;
+}
+
+.brand-tagline {
+    margin: 8px 0 0;
+    color: #9aa3aa;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* با اضافه شدن نام برند، فاصله‌ی فرم کمی تنظیم می‌شود */
+.login .form-content .form {
+    margin-top: 32px;
+}
+
+/* ---------- آیکون فیلدها ---------- */
+.login .form-content .form .input-icon.user::before,
+.login .form-content .form .input-icon.display-name::before {
+    background-image: url("../img/user.svg");
+    background-size: 16px 16px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.login .form-content .form .input-icon.password::before {
+    background-image: url("../img/lock.svg");
+    background-size: 15px 15px;
+}
+
+/* آیکون ایمیل (فرم ثبت‌نام) */
+.login .form-content .form .input-icon.email::before {
+    background-image: url("../img/mail.svg");
+    background-size: 17px 17px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.login .form-content .form .form-group input::placeholder {
+    color: rgba(255, 255, 255, .55);
+}
+
+.login .form-content .form .form-group input:focus {
+    outline: none;
+    border-color: #f1c40f;
+}
+
+/* ---------- دکمه ورود ---------- */
+.btn-company {
+    background-color: #f1c40f;
+    color: #142127;
+    cursor: pointer;
+    transition: background-color .2s ease;
+}
+
+.btn-company:hover,
+.btn-company:active,
+.btn-company:focus {
+    background-color: #d9b00d;
+    color: #142127;
+    outline: none;
+}
+
+/* ---------- متن راهنمای بالای فرم ---------- */
+.login .form-content .reset-content {
+    color: #b9c0c6;
+    font-size: 11px;
+    line-height: 22px;
+    text-align: center;
+    margin: 0 0 22px;
+}
+
+.login .form-content .reset-content a {
+    color: #f1c40f;
+    text-decoration: none;
+}
+
+.login .form-content .reset-content a:hover {
+    text-decoration: underline;
+}
+
+.login .form-content .reset-content span {
+    color: #fff;
+}
+
+/* ---------- فوتر: نکات امنیتی ---------- */
+.login footer .header-footer {
+    cursor: pointer;
+}
+
+.login footer .header-footer p::before {
+    background-image: url("../img/alert.svg");
+    background-size: 20px 20px;
+}
+
+.login footer .modal-login .title-modal::before {
+    background-image: url("../img/alert.svg");
+    background-size: 45px 45px;
+}
+
+/* ---------- پیام تغییر زبان کیبورد ---------- */
+.alert-message {
+    z-index: 20;
+    text-align: center;
+}
+
+/* ---------- مودال نکات امنیتی باید روی شمارش معکوس بیاید ---------- */
+@media only screen and (max-width: 768px) {
+    .login.open footer .list-footer {
+        z-index: 10000;
+    }
+}
+
+/* ---------- خطاهای اعتبارسنجی ---------- */
+/* در قالب اصلی این کادر قرمز همیشه دیده می‌شد، چون اسکریپت ASP.NET
+   کلاس field-validation-valid را به آن اضافه می‌کرد. اینجا هر کادر
+   اعتبارسنجیِ خالی پنهان می‌شود و فقط وقتی پیام دارد نمایش داده می‌شود. */
+.login .form-content .form .form-group .message-validation:empty,
+.login .form-content .form .form-group .message-validation.field-validation-valid {
+    display: none;
+}
+
+.message-validation.field-validation-error {
+    display: block;
+    color: #ff6b6b;
+    text-align: right;
+}
+
+/* ---------- پیام نتیجه‌ی ثبت‌نام ---------- */
+.form-message {
+    min-height: 16px;
+    margin: 12px 0 0;
+    color: #b9c0c6;
+    font-size: 11px;
+    line-height: 20px;
+    text-align: center;
+}
+
+.form-message.ok {
+    color: #5ddc8a;
+}
+
+.form-message.err {
+    color: #ff6b6b;
+}
+
+/* ---------- توضیح زیر فرم ---------- */
+.signup-note {
+    margin: 14px 0 0;
+    color: #8b939a;
+    font-size: 10.5px;
+    line-height: 19px;
+    text-align: center;
+}
+
+/* ---------- اسکرول‌بار تیره ---------- */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1b1f22;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4a5157;
+    border-radius: 4px;
+}

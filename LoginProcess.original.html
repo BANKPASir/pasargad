@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta charset="utf-8" />
+
+    <link href="/shared/css/bootstrap.css" rel="stylesheet" type="text/css" />
+    <link href="/shared/css/main.css" rel="stylesheet" type="text/css" />
+    <link href="/shared/css/internet-bank.css" rel="stylesheet" type="text/css" />
+
+    <link href="/bank/InternetBank/css/main.css?v=pSxNsHnV8NgU1hIurX3h82k_jAI0fvHawPMWDXt5oDk" rel="stylesheet" type="text/css" />
+
+
+    <link rel="shortcut icon" type="image/png" href="/bank/Icon.png?v=wbu9WcyU1vFCZVVXcwlOSSZ62fT9GOyzmxkimqd71y0" />
+
+    <title>ورود به سامانه بانکداری مجازی</title>
+</head>
+<body data-initial-focus="Username">
+    <div class="IRANSans">
+        <div class="alert-message" style="position:fixed">
+            لطفاً زبان کیبورد خود را به انگلیسی تغییر دهید.
+        </div>
+        <div class="login" id="login">
+<form action="/Account/LoginProcess" enctype="application/json" method="post"><input data-val="true" data-val-required="The SubSystem field is required." id="SubSystem" name="SubSystem" type="hidden" value="MobileBank" /><input data-val="true" data-val-required="The RedirectUri field is required." id="RedirectUri" name="RedirectUri" type="hidden" value="/connect/authorize/callback?authzId=74D37C5EFFA159DA0FF0DF31DD2905C49867A25F98CEB2B81C3B07B95C34EB4B" /><input id="ClientId" name="ClientId" type="hidden" value="VirtualBanking_MB" />                <div class="form-content">
+
+                    <div class="logo-company"></div>
+                    <div class="form">
+
+
+
+
+                            <p class="reset-content">
+                                مشتری گرامی، لطفا جهت بازیابی رمز عبور به قسمت
+                                <a href="/ForgetPassword/GetNationalCode?redirectUri=%2Fconnect%2Fauthorize%2Fcallback%3FauthzId%3D74D37C5EFFA159DA0FF0DF31DD2905C49867A25F98CEB2B81C3B07B95C34EB4B&amp;subsystem=MobileBank&amp;clientId=VirtualBanking_MB">فراموشی رمز عبور</a>
+                                مراجعه نمایید. نام کاربری شما به صورت پیش فرض،
+                                <span>کدملی</span>
+                                است.
+                            </p>
+
+
+
+
+
+                        <section class="form-group user input-icon">
+                            <span class="message-validation field-validation-valid" data-valmsg-for="Username" data-valmsg-replace="true" id="Username-error"></span>
+
+                            <input aria-describedby="Username-error" aria-invalid="false" aria-label="&#x646;&#x627;&#x645; &#x6A9;&#x627;&#x631;&#x628;&#x631;&#x6CC;" class="enLang text-box single-line" data-val="true" data-val-required="&#x646;&#x627;&#x645; &#x6A9;&#x627;&#x631;&#x628;&#x631;&#x6CC; &#x631;&#x627; &#x648;&#x627;&#x631;&#x62F; &#x646;&#x645;&#x627;&#x6CC;&#x6CC;&#x62F;." id="Username" name="Username" placeholder="&#x646;&#x627;&#x645; &#x6A9;&#x627;&#x631;&#x628;&#x631;&#x6CC;" tabindex="1" type="text" value="" />
+                        </section>
+                        <section class="form-group password input-icon">
+                            <span class="message-validation field-validation-valid" data-valmsg-for="Password" data-valmsg-replace="true" id="Password-error"></span>
+
+                            <input aria-describedby="Password-error" aria-invalid="false" aria-label="&#x631;&#x645;&#x632; &#x639;&#x628;&#x648;&#x631;" autocomplete="off" class="enLang text-box single-line" data-val="true" data-val-required="&#x631;&#x645;&#x632; &#x639;&#x628;&#x648;&#x631; &#x631;&#x627; &#x648;&#x627;&#x631;&#x62F; &#x646;&#x645;&#x627;&#x6CC;&#x6CC;&#x62F;." id="Password" name="Password" placeholder="&#x631;&#x645;&#x632; &#x639;&#x628;&#x648;&#x631;" tabindex="2" type="password" value="" />
+                        </section>
+
+                        <input id="btnLoginProcess" type="submit" class="btn btn-company" value="ورود" tabindex="6" />
+                            <div class="forget-password">
+                                <a tabindex="7" href="/ForgetPassword/GetNationalCode?redirectUri=%2Fconnect%2Fauthorize%2Fcallback%3FauthzId%3D74D37C5EFFA159DA0FF0DF31DD2905C49867A25F98CEB2B81C3B07B95C34EB4B&amp;subsystem=MobileBank&amp;clientId=VirtualBanking_MB">
+                                    فراموشی رمز عبور
+                                </a>
+                            </div>
+                    </div>
+                </div>
+                <footer class="clearfix">
+                    <header class="header-footer">
+                        <p>
+                            نکات امنیتی
+                        </p>
+                    </header>
+                    <div class="list-footer modal-login">
+                        <a class="colse-modal">
+                            <img src="/Shared/img/InternetBank/close.svg" alt="">
+                        </a>
+                        <p class="title-modal">
+                            نکات امنیتی
+                        </p>
+                        <section>
+                            <ul>
+
+                                    <li>
+                                        <span>
+                                            &#x628;&#x627;&#x646;&#x6A9; &#x647;&#x631;&#x6AF;&#x632; &#x627;&#x637;&#x644;&#x627;&#x639;&#x627;&#x62A; &#x645;&#x62D;&#x631;&#x645;&#x627;&#x646;&#x647; &#x634;&#x645;&#x627; &#x631;&#x627; &#x627;&#x632; &#x637;&#x631;&#x6CC;&#x642; &#x627;&#x6CC;&#x645;&#x6CC;&#x644; &#x627;&#x631;&#x633;&#x627;&#x644; &#x6CC;&#x627; &#x62F;&#x631;&#x62E;&#x648;&#x627;&#x633;&#x62A; &#x646;&#x645;&#x6CC;&#x200C;&#x6A9;&#x646;&#x62F;.
+                                        </span>
+                                    </li>
+                                    <li>
+                                        <span>
+                                            جهت اطلاعات بیشتر روی لینک  <a id="securityGuide1" href="/Account/SecurityWarning" target="_blank" class="securityGuide">هشدار امنیتی</a> کلیک نمایید.
+                                        </span>
+                                    </li>
+                            </ul>
+                        </section>
+                    </div>
+                </footer>
+                <input type="hidden" value="120" id="RedirectTime" />
+                <input type="hidden" value="https://vbank.bpi.ir" id="RedirectUrl" />
+<input name="__RequestVerificationToken" type="hidden" value="CfDJ8KF_XHKpVnlPsuSk6LL9bJ4l5rhR20Mb6FolQX1DYQItjJe2dCEG0RuPQ26Rf-lKtiD8dbH3hI4iK2JlB_-yKpdPdYoUahE05tbFgzO0uXxbzm96E3lMfjjCnecFM4wt3j9GAoTrqKehKHn9fBy7xOU" /></form>        </div>
+    </div>
+
+
+
+    <script src="/Shared/js/dotinium.min.js?v=CTz0WsZKr7qGkqWlj_LfMmYUk5owTUFGM0iTqoJm4Vs"></script>
+    <script src="/Shared/js/login.js?v=tLQt55gfe2XSI6Ut7WyY-BawGDCEV7ahuDpXJF5vcw4"></script>
+    <script src="/Shared/js/loginProcess.js?v=535Bn4EhQyyuUIsnkjt055ow8A_30hrPfm1amDFXj10"></script>
+    <script src="/Shared/js/counter.js?v=kLke1F766CnrhdpDhFnBue5lvHb9T7oTlDzFHa-dpuU"></script>
+</body>
+</html>
